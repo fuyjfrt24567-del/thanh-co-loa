@@ -1,0 +1,29 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.idea/
+/Assets/Captures/
+/Screenshots/
+/AgentScripts/
+
+# Server
+Server/**/bin/
+Server/**/obj/
+Server/**/*.db
+Server/**/*.db-shm
+Server/**/*.db-wal

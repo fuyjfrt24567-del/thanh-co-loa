@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dc796fa49529aa44b96bf65c85dbbfa, type: 3}
+  m_Name: level3
+  m_EditorClassIdentifier: Assembly-CSharp::CoLoa.LevelData
+  id: level3
+  number: 3
+  title: "Th\xE0nh N\u1ED9i"
+  story: "Tr\u1EADn quy\u1EBFt chi\u1EBFn! T\u01B0\u1EDBng gi\u1EB7c \u0111\xEDch th\xE2n c\u1EA7m qu\xE2n \u0111\xE1nh v\xE0o th\xE0nh N\u1ED9i. N\u1ECF Th\u1EA7n l\xE0 hy v\u1ECDng cu\u1ED1i c\xF9ng."
+  startGold: 380
+  lives: 20
+  hpMultiplier: 1.45
+  map:
+  - T..S..T.......T....S
+  - ...#...........R...#
+  - .T.#..T....T.......#
+  - ...#################
+  - .T.........#.....T..
+  - ..##########...T....
+  - ..#........R........
+  - ..#....T.....T......
+  - ..################..
+  - .T...............#..
+  - ....H....R.......#.T
+  - ...C##############..
+  - TT...R....TT.....RTT
+  waves:
+  - groups:
+    - enemyId: footman
+      count: 12
+      interval: 0.8
+      delay: 0
+      spawnIndex: -1
+  - groups:
+    - enemyId: cavalry
+      count: 10
+      interval: 0.6
+      delay: 0
+      spawnIndex: 0
+    - enemyId: footman
+      count: 10
+      interval: 0.8
+      delay: 0
+      spawnIndex: 1
+  - groups:
+    - enemyId: shield
+      count: 8
+      interval: 1.2
+      delay: 0
+      spawnIndex: -1
+    - enemyId: footman
+      count: 10
+      interval: 0.6
+      delay: 3
+      spawnIndex: -1
+  - groups:
+    - enemyId: elephant
+      count: 2
+      interval: 3
+      delay: 0
+      spawnIndex: -1
+    - enemyId: cavalry
+      count: 10
+      interval: 0.5
+      delay: 3
+      spawnIndex: -1
+  - groups:
+    - enemyId: shield
+      count: 12
+      interval: 0.9
+      delay: 0
+      spawnIndex: 0
+    - enemyId: cavalry
+      count: 12
+      interval: 0.5
+      delay: 0
+      spawnIndex: 1
+  - groups:
+    - enemyId: footman
+      count: 24
+      interval: 0.35
+      delay: 0
+      spawnIndex: -1
+    - enemyId: elephant
+      count: 2
+      interval: 3
+      delay: 6
+      spawnIndex: -1
+  - groups:
+    - enemyId: shield
+      count: 14
+      interval: 0.7
+      delay: 0
+      spawnIndex: -1
+    - enemyId: cavalry
+      count: 14
+      interval: 0.4
+      delay: 4
+      spawnIndex: -1
+  - groups:
+    - enemyId: elephant
+      count: 4
+      interval: 2.5
+      delay: 0
+      spawnIndex: -1
+    - enemyId: shield
+      count: 10
+      interval: 0.8
+      delay: 5
+      spawnIndex: -1
+  - groups:
+    - enemyId: cavalry
+      count: 20
+      interval: 0.3
+      delay: 0
+      spawnIndex: 0
+    - enemyId: footman
+      count: 20
+      interval: 0.3
+      delay: 2
+      spawnIndex: 1
+    - enemyId: elephant
+      count: 2
+      interval: 3
+      delay: 8
+      spawnIndex: -1
+  - groups:
+    - enemyId: shield
+      count: 16
+      interval: 0.6
+      delay: 0
+      spawnIndex: -1
+    - enemyId: elephant
+      count: 4
+      interval: 2
+      delay: 6
+      spawnIndex: -1
+  - groups:
+    - enemyId: footman
+      count: 20
+      interval: 0.3
+      delay: 0
+      spawnIndex: -1
+    - enemyId: cavalry
+      count: 16
+      interval: 0.35
+      delay: 3
+      spawnIndex: -1
+    - enemyId: shield
+      count: 14
+      interval: 0.6
+      delay: 6
+      spawnIndex: -1
+    - enemyId: elephant
+      count: 4
+      interval: 2
+      delay: 10
+      spawnIndex: -1
+  - groups:
+    - enemyId: general
+      count: 1
+      interval: 1
+      delay: 0
+      spawnIndex: -1
+    - enemyId: shield
+      count: 12
+      interval: 0.8
+      delay: 4
+      spawnIndex: -1
+    - enemyId: elephant
+      count: 3
+      interval: 3
+      delay: 10
+      spawnIndex: -1
+    - enemyId: cavalry
+      count: 16
+      interval: 0.4
+      delay: 14
+      spawnIndex: -1

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d476158d56b7b1f43bc0065ecbaa101b, type: 3}
+  m_Name: archer
+  m_EditorClassIdentifier: Assembly-CSharp::CoLoa.TowerData
+  id: archer
+  displayName: "Ch\xF2i Cung Th\u1EE7"
+  description: "B\u1EAFn nhanh, r\u1EBB. H\u1EE3p \u0111\u1EC3 ch\u1EB7n b\u1ED9 binh v\xE0 k\u1EF5 binh."
+  kind: 0
+  order: 0
+  cost: 70
+  hotkey: 1
+  levels:
+  - upgradeCost: 0
+    range: 6.5
+    damage: 14
+    fireRate: 1.25
+    splashRadius: 0
+    pierce: 1
+    slow: 0
+  - upgradeCost: 60
+    range: 7
+    damage: 22
+    fireRate: 1.4
+    splashRadius: 0
+    pierce: 1
+    slow: 0
+  - upgradeCost: 90
+    range: 7.5
+    damage: 34
+    fireRate: 1.6
+    splashRadius: 0
+    pierce: 1
+    slow: 0

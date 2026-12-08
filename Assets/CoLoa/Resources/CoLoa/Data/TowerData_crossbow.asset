@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d476158d56b7b1f43bc0065ecbaa101b, type: 3}
+  m_Name: crossbow
+  m_EditorClassIdentifier: Assembly-CSharp::CoLoa.TowerData
+  id: crossbow
+  displayName: "N\u1ECF Th\u1EA7n"
+  description: "T\u1EA7m r\u1EA5t xa, t\xEAn xuy\xEAn th\u1EE7ng nhi\u1EC1u \u0111\u1ECBch v\xE0 xuy\xEAn gi\xE1p t\u1ED1t."
+  kind: 1
+  order: 1
+  cost: 130
+  hotkey: 2
+  levels:
+  - upgradeCost: 0
+    range: 10
+    damage: 48
+    fireRate: 0.45
+    splashRadius: 0
+    pierce: 3
+    slow: 0
+  - upgradeCost: 110
+    range: 11
+    damage: 75
+    fireRate: 0.5
+    splashRadius: 0
+    pierce: 4
+    slow: 0
+  - upgradeCost: 160
+    range: 12.5
+    damage: 115
+    fireRate: 0.55
+    splashRadius: 0
+    pierce: 6
+    slow: 0
